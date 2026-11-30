@@ -2,6 +2,8 @@ import edu.macalester.graphics.*;
 import edu.macalester.graphics.ui.Button;
 import java.awt.*;
 
+import breakout.BreakoutMain;
+
 /**
  * The main container for the graphics objects and all active game objects.
  * also creates and stores the rows of bricks used in the game.

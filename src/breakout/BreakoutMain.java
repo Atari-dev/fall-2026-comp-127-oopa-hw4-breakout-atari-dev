@@ -1,5 +1,8 @@
+package breakout;
 import java.awt.*;
 import java.util.ArrayList;
+
+import Window;
 import edu.macalester.graphics.*;
 import edu.macalester.graphics.events.Key;
 
